@@ -1,0 +1,10 @@
+# BUILD.jobs — package the example "greeting" fetcher (a shell script) as a JOBS
+# artifact (places fetch at the artifact root using the seeded shell).
+
+def build():
+    return struct(
+        inputs = {},
+        env = {},
+        script = 'mkdir -p "$out"; cp "$SRC/fetch" "$out/fetch"; chmod +x "$out/fetch"',
+        runtime_deps = [],
+    )
