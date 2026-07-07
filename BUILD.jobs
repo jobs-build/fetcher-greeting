@@ -3,6 +3,7 @@
 
 def build():
     return struct(
+        name = "greeting fetcher",
         inputs = {},
         env = {},
         script = 'mkdir -p "$out"; cp "$SRC/fetch" "$out/fetch"; chmod +x "$out/fetch"',
